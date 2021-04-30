@@ -2,5 +2,16 @@
 
 ### First Year Projects
 
-1. [Memory Game With Arduino and Matlab](https://www.youtube.com/watch?v=2E-CwARq21g) - This was selected as the best first year project 
+1. [Memory Game With Arduino and Matlab](https://www.youtube.com/watch?v=2E-CwARq21g)  (The best first year project)
+2. [Line Following Robot Project](https://scontent.fcmb10-1.fna.fbcdn.net/v/t1.6435-9/53241000_10156168435080959_6508266885404950528_n.jpg?_nc_cat=111&ccb=1-3&_nc_sid=cdbe9c&_nc_ohc=nthOjItJOr4AX_WJxuT&_nc_ht=scontent.fcmb10-1.fna&oh=47724107107f1a17f579906e1cb591b8&oe=60B059EC) 
 
+
+### Second Year Projects
+
+1. Prototype of Arithmatic and Logic Unit
+2. [Fractals Using Java Treads](https://github.com/viradhanus/Fractals-using-java-treads)
+3. [Auction Server](https://github.com/viradhanus/Auction-server)
+
+### Third Year Projects
+
+1. [Embedded Systems](https://github.com/viradhanus/Embedded-Systems)
