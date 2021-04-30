@@ -11,6 +11,7 @@
 1. Prototype of Arithmatic and Logic Unit
 2. [Fractals Using Java Treads](https://github.com/viradhanus/Fractals-using-java-treads)
 3. [Auction Server](https://github.com/viradhanus/Auction-server)
+4. [Building a Simple Processor](https://github.com/viradhanus/Building-a-Simple-Processor)
 
 ### Third Year Projects
 
