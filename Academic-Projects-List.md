@@ -12,6 +12,7 @@
 4. [Build a Simple Processor (Verilog HDL)](https://github.com/viradhanus/Building-a-Simple-Processor)
 5. [Software Construction (Java)](https://github.com/viradhanus/Software-Construction---Java)
 6. [Network and Web Application Design (Python)](https://github.com/viradhanus/Network-and-Web-Application-Design)
+7. [Containers with Docker](https://github.com/viradhanus/Containers-with-Docker)
 
 ### Third Year Projects
 
