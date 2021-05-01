@@ -10,8 +10,8 @@
 2. [Fractals Using Java Treads](https://github.com/viradhanus/Fractals-using-java-treads)
 3. [Auction Server](https://github.com/viradhanus/Auction-server)
 4. [Build a Simple Processor Using Verilog HDL](https://github.com/viradhanus/Building-a-Simple-Processor)
-5. [Software-Construction (Java)](https://github.com/viradhanus/Software-Construction---Java)
-6. [Network-and-Web-Application-Design (Python)](https://github.com/viradhanus/Network-and-Web-Application-Design)
+5. [Software Construction (Java)](https://github.com/viradhanus/Software-Construction---Java)
+6. [Network and Web Application Design (Python)](https://github.com/viradhanus/Network-and-Web-Application-Design)
 
 ### Third Year Projects
 
