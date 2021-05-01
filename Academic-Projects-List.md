@@ -17,3 +17,4 @@
 ### Third Year Projects
 
 1. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
+2. [Data Structures and Algorithms (C / Java) ](https://github.com/viradhanus/Data-Structures-and-Algorithms)
