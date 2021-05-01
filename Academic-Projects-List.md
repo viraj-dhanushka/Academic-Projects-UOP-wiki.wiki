@@ -15,4 +15,4 @@
 
 ### Third Year Projects
 
-1. [Embedded Systems](https://github.com/viradhanus/Embedded-Systems)
+1. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
