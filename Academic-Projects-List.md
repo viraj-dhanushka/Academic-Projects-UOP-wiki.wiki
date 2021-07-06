@@ -1,20 +1,21 @@
-### First Year Projects
+### First-Year Projects
 
-1. [Memory Game With Arduino and Matlab](https://www.youtube.com/watch?v=2E-CwARq21g)  (Best First Year Project)
+1. [Memory Game (Arduino, MATLAB)](https://www.youtube.com/watch?v=2E-CwARq21g)  (Best First Year Project)
 2. [Line Following Robot Project](https://scontent.fcmb10-1.fna.fbcdn.net/v/t1.6435-9/53241000_10156168435080959_6508266885404950528_n.jpg?_nc_cat=111&ccb=1-3&_nc_sid=cdbe9c&_nc_ohc=nthOjItJOr4AX_WJxuT&_nc_ht=scontent.fcmb10-1.fna&oh=47724107107f1a17f579906e1cb591b8&oe=60B059EC) 
 
 
-### Second Year Projects
+### Second-Year Projects
 
-1. [Prototype of Arithmatic and Logic Unit](https://github.com/viradhanus/Arithmatic-and-Logic-Unit-Prototype)
-2. [Fractals Using Java Treads](https://github.com/viradhanus/Fractals-using-java-treads)
-3. [Auction Server (Java)](https://github.com/viradhanus/Auction-server)
-4. [Build a Simple Processor (Verilog HDL)](https://github.com/viradhanus/Building-a-Simple-Processor)
+1. [Prototype of Arithmetic and Logic Unit](https://github.com/viradhanus/Arithmatic-and-Logic-Unit-Prototype)
+2. [Fractals Implementation (Java)](https://github.com/viradhanus/Fractals-using-java-treads)
+3. [Auction System (Java)](https://github.com/viradhanus/Auction-server)
+4. [Verilog based CPU (Verilog HDL)](https://github.com/viradhanus/Building-a-Simple-Processor)
 5. [Software Construction (Java)](https://github.com/viradhanus/Software-Construction---Java)
 6. [Network and Web Application Design (Python)](https://github.com/viradhanus/Network-and-Web-Application-Design)
 7. [Containers with Docker](https://github.com/viradhanus/Containers-with-Docker)
 
-### Third Year Projects
+### Third-Year Projects
 
-1. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
-2. [Data Structures and Algorithms (C / Java) ](https://github.com/viradhanus/Data-Structures-and-Algorithms)
+1. [Digital Signage Based User Targeted Advertising (Flutter, Firebase, OpenCV, Python, Arduino, Bash, MQTT, Raspberry Pi, NodeMCU)](https://github.com/cepdnaclk/e16-3yp-digital-signage-based-user-targeted-advertising)
+2. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
+3. [Data Structures and Algorithms (C / Java) ](https://github.com/viradhanus/Data-Structures-and-Algorithms)
