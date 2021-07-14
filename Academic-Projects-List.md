@@ -13,6 +13,7 @@
 5. [Software Construction (Java)](https://github.com/viradhanus/Software-Construction---Java)
 6. [Network and Web Application Design (Python)](https://github.com/viradhanus/Network-and-Web-Application-Design)
 7. [Containers with Docker](https://github.com/viradhanus/Containers-with-Docker)
+8. [Sale Library (Drupal, PHP, MySQL)](https://github.com/viradhanus/Sale-Library)
 
 ### Third-Year Projects
 
