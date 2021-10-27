@@ -1,6 +1,6 @@
 ### First-Year Projects
 
-1. [Memory Game (Arduino, MATLAB)](https://www.youtube.com/watch?v=2E-CwARq21g) 
+1. [Memory Game (Arduino / MATLAB)](https://www.youtube.com/watch?v=2E-CwARq21g) 
 2. [Line Following Robot Project](https://scontent.fcmb10-1.fna.fbcdn.net/v/t1.6435-9/53241000_10156168435080959_6508266885404950528_n.jpg?_nc_cat=111&ccb=1-3&_nc_sid=cdbe9c&_nc_ohc=nthOjItJOr4AX_WJxuT&_nc_ht=scontent.fcmb10-1.fna&oh=47724107107f1a17f579906e1cb591b8&oe=60B059EC) 
 
 
@@ -21,3 +21,5 @@
 2. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
 3. [Data Structures and Algorithms (C / Java) ](https://github.com/viradhanus/Data-Structures-and-Algorithms)
 4. [Software Engineering (Java) ](https://github.com/viradhanus/Software-Engineering)
+5. [Weather Forecasting with RNN (Python) ](https://github.com/viradhanus/Weather-Forecasting-with-RNN)
+6. [Smart Irrigation System for Open Field Cultivations (Arduino / C) ](https://github.com/viradhanus/e16-co326-Agriculture-Monitoring-and-Control-System/tree/main/Open%20Field%20Farming)
