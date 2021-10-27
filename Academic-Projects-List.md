@@ -18,8 +18,8 @@
 ### Third-Year Projects
 
 1. [Digital Signage Based User Targeted Advertising (Flutter, Firebase, OpenCV, Python, Arduino, Bash, MQTT, Raspberry Pi, NodeMCU)](https://github.com/cepdnaclk/e16-3yp-digital-signage-based-user-targeted-advertising)
-2. [Embedded Systems (C)](https://github.com/viradhanus/Embedded-Systems)
-3. [Data Structures and Algorithms (C / Java) ](https://github.com/viradhanus/Data-Structures-and-Algorithms)
+2. [Embedded Systems (C) [Lab based Mini Group Projects]](https://github.com/viradhanus/Embedded-Systems)
+3. [Data Structures and Algorithms (C / Java) [Labs]](https://github.com/viradhanus/Data-Structures-and-Algorithms)
 4. [Simple Unit Test Programme (Java) ](https://github.com/viradhanus/Simple-Unit-Test-Programme)
 5. [Weather Forecasting with RNN (Python) ](https://github.com/viradhanus/Weather-Forecasting-with-RNN)
 6. [Smart Irrigation System for Open Field Cultivations (Arduino / C) ](https://github.com/viradhanus/e16-co326-Agriculture-Monitoring-and-Control-System/tree/main/Open%20Field%20Farming)
