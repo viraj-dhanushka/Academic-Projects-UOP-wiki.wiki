@@ -23,3 +23,7 @@
 4. [Simple Unit Test Programme (Java) ](https://github.com/viradhanus/Simple-Unit-Test-Programme)
 5. [Weather Forecasting with RNN (Python / TensorFlow / Numpy / Matplotlib) ](https://github.com/viradhanus/Weather-Forecasting-with-RNN)
 6. [Smart Irrigation System for Open Field Cultivations (Arduino / C) ](https://github.com/viradhanus/e16-co326-Agriculture-Monitoring-and-Control-System/tree/main/Open%20Field%20Farming)
+
+### Final-Year Projects
+
+1. [Food Recommendation System Using Machine Learning for Diabetic Patients (Flutter, Azure, Python, scikit-learn, Open Food Facts) - Ongoing](https://cepdnaclk.github.io/e16-4yp-Food-Recommendation-System-Using-Machine-Learning-for-Diabetic-Patients-in-Sri-Lanka/)
