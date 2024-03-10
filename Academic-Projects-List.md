@@ -26,4 +26,4 @@
 
 ### Final-Year Research Project - Ongoing
 
-1. [Food Recommendation System Using Machine Learning for Diabetic Patients (Flutter, Azure, Python, scikit-learn, Open Food Facts)](https://github.com/cepdnaclk/e16-4yp-Food-Recommendation-System-Using-Machine-Learning-for-Diabetic-Patients)
+1. [Food Recommendation System Using Machine Learning for Diabetic Patients (Flutter, Azure, Python, scikit-learn, Open Food Facts)](https://cepdnaclk.github.io/e16-4yp-Food-Recommendation-System-Using-Machine-Learning-for-Diabetic-Patients/)
